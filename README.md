@@ -10,7 +10,6 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/v/release/abelmercadal/Nubo?label=versión&color=6c5ce7&style=flat-square" alt="Versión">
   <img src="https://img.shields.io/badge/Windows_10%2F11-64_bits-6c5ce7?style=flat-square" alt="Windows 10/11">
   <img src="https://img.shields.io/badge/macOS-Apple_e_Intel-6c5ce7?style=flat-square" alt="macOS">
   <img src="https://img.shields.io/badge/cifrado-de_extremo_a_extremo-6c5ce7?style=flat-square" alt="Cifrado de extremo a extremo">
